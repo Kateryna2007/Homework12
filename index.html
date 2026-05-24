@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.card-box {
+    background-color: #84b3b2; 
+    width: 550px;
+    height: 330px;
+    border-radius: 10px;       
+    position: relative;      
+    padding: 40px;            
+    overflow: hidden;          
+}
+
+.orange-title {
+    background-color: #e06228; 
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 20px;
+    position: absolute;        
+    top: 35px;                            
+    box-shadow: 2px 4px 5px rgba(0,0,0,0.2);
+}
+form {
+    margin-top: 55px;          
+    width: 60%;                
+}
+.input-block {
+    margin-bottom: 20px;      
+}
+label {
+    display: block;
+    color: #3b5e5d;            
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 5px;    
+}
+input {
+    width: 100%;
+    background-color: rgba(241, 233, 233, 0.15); 
+    border: none;
+    border-bottom: 1px solid #436b6a; 
+    padding: 6px 10px;
+    color: white;             
+    font-size: 15px;
+    outline: none;            
+}
+input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+.bottom-row {
+    display: flex;            
+    justify-content: space-between;
+}
+.expiry-section {
+    width: 60%;                
+}
+.two-inputs {
+    display: flex;
+    gap: 10px;                 
+}
+.csv-section {
+    width: 30%;              
+}
+
+.small-input {
+    text-align: center;
+}
+.card-image {
+    position: absolute;        
+    bottom: 0;                 
+    right: 0;                 
+    width: 230px;              
+    height: auto;
+}
+</style>
+</head>
+<body>
+<div class="card-box">
+        <div class="orange-title">
+            CREDIT CARD DETAILS
+        </div>
+        <form>
+            <div class="input-block">
+                <label>Card Number</label>
+                <input type="text" placeholder="1234 5678 9012 3456" maxlength="19">
+            </div>
+            <div class="input-block">
+                <label>Name On Card</label>
+                <input type="text" placeholder="Name Surname">
+            </div>
+            <div class="bottom-row">
+                <div class="expiry-section">
+                    <label>Expire Date</label>
+                    <div class="two-inputs">
+                        <input type="text" placeholder="02" maxlength="2" class="small-input">
+                        <input type="text" placeholder="2017" maxlength="4" class="small-input">
+                    </div>
+                </div>
+
+                <div class="csv-section">
+                    <label>CSV No.</label>
+                    <input type="password" placeholder="***" maxlength="3" class="small-input">
+                </div>
+            </div>
+        </form>
+        <img src="icons_ht/moon_flag.png" alt="" class="card-image">
+<a href="index1.html">Завдання 2</a>
+    </div>
+
+</body>
+</html>
